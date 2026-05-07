@@ -1,0 +1,190 @@
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 07:35:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 07:40:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 07:45:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 07:50:13"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 07:55:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 08:00:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 08:05:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 08:10:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 09:44:17"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 09:44:17"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 09:44:17"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:44:17"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:45:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 09:46:13"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 09:46:13"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 09:46:14"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:46:14"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 09:46:55"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 09:46:55"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 09:46:55"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:46:55"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:50:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:55:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 09:58:00"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 09:58:00"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 09:58:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:58:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 09:58:04"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 09:58:04"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 09:58:04"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 09:58:04"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:00:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:05:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:10:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:10:16"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:10:16"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:10:16"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:10:16"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:10:29"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:10:29"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:10:29"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:10:29"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:10:32"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:10:32"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:10:32"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:10:32"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:10:34"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:10:34"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:10:34"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:10:34"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:10:40"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:10:40"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:10:40"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:10:40"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:15:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:20:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:25:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:28:23"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:28:23"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:28:23"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:28:23"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:30:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:35:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:40:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:45:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:50:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:55:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:56:43"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:56:43"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:56:43"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:56:43"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:56:46"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:56:46"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:56:47"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:56:47"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:56:50"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:56:50"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:56:50"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:56:50"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:56:58"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:56:58"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:56:58"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:56:58"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 10:57:02"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 10:57:02"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 10:57:02"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 10:57:02"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:00:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:05:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:10:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:15:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:20:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:25:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:30:00"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:34:57"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:35:00"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:00"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:01"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:01"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:02"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:02"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:03"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:04"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:04"}
+{"level":"info","message":"Users fetched from cache","timestamp":"2026-05-07 11:35:04"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:40:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:45:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:50:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 11:55:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:00:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:05:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:10:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:15:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:20:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:25:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:30:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:35:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:40:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:45:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:50:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 12:55:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:00:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:05:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:10:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:15:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:20:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:25:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:30:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:35:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:40:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:45:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:50:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:55:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 13:58:51"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 13:58:51"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 13:58:51"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:58:52"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 13:58:56"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 13:58:56"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 13:58:56"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:58:56"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 13:59:08"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 13:59:08"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 13:59:08"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 13:59:08"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:00:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:00:18"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:00:18"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:00:18"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:00:18"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:02:15"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:02:15"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:02:15"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:02:15"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:02:36"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:02:37"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:02:37"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:02:37"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:02:45"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:02:45"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:02:45"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:02:45"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:05:00"}
+{"level":"info","message":"User logged in successfully","timestamp":"2026-05-07 14:07:36"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:10:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:15:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:20:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:25:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:30:00"}
+{"level":"info","message":"User logged in successfully","timestamp":"2026-05-07 14:30:38"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:35:00"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:35:03"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:35:03"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:35:03"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:35:03"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:37:26"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:37:26"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:37:26"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:37:26"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-05-07 14:37:30"}
+{"level":"info","message":"Refresh token cleanup cron started with schedule: */5 * * * *","timestamp":"2026-05-07 14:37:30"}
+{"level":"info","message":"Connected to Redis","timestamp":"2026-05-07 14:37:30"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:37:30"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:40:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:45:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:50:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 14:55:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 15:00:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 15:05:00"}
+{"level":"info","message":"Refresh token cleanup finished. Deleted: 0","timestamp":"2026-05-07 15:10:00"}

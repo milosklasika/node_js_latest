@@ -14,8 +14,24 @@ import { sendResponse } from "../utils/apiResponse.js";
 
 export const listPosts = async (req, res) => {
   try {
-    const { posts, source } = await getAllPosts(req.authorId);
-    return sendResponse(res, 200, "Posts fetched successfully", { posts, source });
+    const page = Math.max(Number.parseInt(req.query.page, 10) || 1, 1);
+    const limit = Math.min(
+      Math.max(Number.parseInt(req.query.limit, 10) || 10, 1),
+      100,
+    );
+    const { posts, count, totalPages, source } = await getAllPosts(
+      req.authorId,
+      page,
+      limit,
+    );
+    return sendResponse(res, 200, "Posts fetched successfully", {
+      posts,
+      count,
+      page,
+      limit,
+      totalPages,
+      source,
+    });
   } catch (error) {
     logger.error("List posts error:", error);
     return sendResponse(res, 500, "Error fetching posts", {

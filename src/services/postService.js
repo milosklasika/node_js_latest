@@ -16,10 +16,10 @@ const getCacheTtlWithJitter = () =>
   POSTS_CACHE_TTL_SECONDS +
   Math.floor(Math.random() * POSTS_CACHE_TTL_JITTER_SECONDS);
 
-const getPostListCacheKey = (authorId) =>
+const getPostListCacheKey = (authorId, page, limit) =>
   authorId
-    ? `${CACHE_NAMESPACE}:posts:author:${authorId}:list`
-    : `${CACHE_NAMESPACE}:posts:all`;
+    ? `${CACHE_NAMESPACE}:posts:author:${authorId}:list:page:${page}:limit:${limit}`
+    : `${CACHE_NAMESPACE}:posts:all:page:${page}:limit:${limit}`;
 const getPostByIdCacheKey = (authorId, postId) =>
   `${CACHE_NAMESPACE}:posts:author:${authorId}:item:${postId}`;
 const getLockKey = (cacheKey) => `${cacheKey}:lock`;
@@ -119,22 +119,61 @@ const writeCachePayload = async (cacheKey, payload, ttlSeconds) => {
   await safeRedisSetEx(cacheKey, serializeCacheValue(payload), ttlSeconds);
 };
 
+const safeRedisScanKeys = async (pattern) => {
+  const collectedKeys = [];
+  let cursor = "0";
+
+  try {
+    do {
+      const [nextCursor, keys] = await redisClient.scan(
+        cursor,
+        "MATCH",
+        pattern,
+        "COUNT",
+        100,
+      );
+      cursor = nextCursor;
+      collectedKeys.push(...keys);
+    } while (cursor !== "0");
+  } catch (error) {
+    logger.warn("Redis SCAN failed, skipping cache pattern cleanup", {
+      pattern,
+      error,
+    });
+    return [];
+  }
+
+  return collectedKeys;
+};
+
 const invalidatePostCaches = async ({ authorId, postId }) => {
-  const keysToDelete = [getPostListCacheKey(), getPostListCacheKey(authorId)];
+  const listPatterns = [
+    `${CACHE_NAMESPACE}:posts:all:page:*`,
+    `${CACHE_NAMESPACE}:posts:author:${authorId}:list:page:*`,
+  ];
+  const listKeys = await Promise.all(
+    listPatterns.map((pattern) => safeRedisScanKeys(pattern)),
+  );
+
+  const keysToDelete = [...listKeys.flat()];
 
   if (postId) {
     keysToDelete.push(getPostByIdCacheKey(authorId, postId));
   }
 
+  if (keysToDelete.length === 0) {
+    return;
+  }
+
   await Promise.all(keysToDelete.map((key) => safeRedisDel(key)));
 };
 
-export const getAllPosts = async (authorId) => {
-  const cacheKey = getPostListCacheKey(authorId);
+export const getAllPosts = async (authorId, page = 1, limit = 10) => {
+  const cacheKey = getPostListCacheKey(authorId, page, limit);
   const lockKey = getLockKey(cacheKey);
   const cachedPosts = await readCachePayload(cacheKey);
   if (cachedPosts) {
-    return { posts: cachedPosts, source: "cache" };
+    return { ...cachedPosts, source: "cache" };
   }
 
   const lockAcquired = await safeAcquireLock(lockKey);
@@ -145,18 +184,31 @@ export const getAllPosts = async (authorId) => {
       ? deserializeCacheValue(cachedAfterWaitRaw, cacheKey)
       : null;
     if (cachedAfterWait) {
-      return { posts: cachedAfterWait, source: "cache" };
+      return { ...cachedAfterWait, source: "cache" };
     }
   }
 
   try {
-    const posts = await prisma.post.findMany({
-      where: authorId ? { authorId } : undefined,
-      orderBy: { id: "desc" },
-    });
+    const where = authorId ? { authorId } : undefined;
+    const [posts, totalCount] = await Promise.all([
+      prisma.post.findMany({
+        where,
+        orderBy: { id: "desc" },
+        skip: (page - 1) * limit,
+        take: limit,
+      }),
+      prisma.post.count({ where }),
+    ]);
 
-    await writeCachePayload(cacheKey, posts, getCacheTtlWithJitter());
-    return { posts, source: "database" };
+    const payload = {
+      posts,
+      count: totalCount,
+      page,
+      limit,
+      totalPages: Math.ceil(totalCount / limit),
+    };
+    await writeCachePayload(cacheKey, payload, getCacheTtlWithJitter());
+    return { ...payload, source: "database" };
   } finally {
     if (lockAcquired) {
       await safeRedisDel(lockKey);
