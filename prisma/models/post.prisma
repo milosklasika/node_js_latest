@@ -1,0 +1,12 @@
+model Post {
+  id       String  @id @default(uuid())
+  title    String
+  content  String?
+  image    String?
+  authorId String
+  author   User    @relation(fields: [authorId], references: [id])
+
+  @@index([title])
+  @@index([authorId])
+}
+
