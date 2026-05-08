@@ -17,6 +17,8 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@apollo/server": "^5.5.1",
+    "@as-integrations/express5": "^1.1.2",
     "@prisma/adapter-pg": "^7.7.0",
     "@prisma/client": "^7.7.0",
     "argon2": "^0.44.0",
@@ -27,6 +29,7 @@
     "express": "^5.2.1",
     "express-rate-limit": "^8.4.1",
     "fs-extra": "^11.3.4",
+    "graphql": "^16.14.0",
     "ioredis": "^5.10.1",
     "joi": "^18.1.2",
     "jsonwebtoken": "^9.0.3",
